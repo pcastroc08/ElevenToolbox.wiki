@@ -26,3 +26,9 @@ Aquí encontrarás soluciones a los problemas más comunes al usar ElevenToolbox
 1. Configuración → Personalización → Colores
 2. Activa _Modo claro_ o _Modo oscuro_
 3. ElevenToolbox detectará el cambio automáticamente
+## ❗ El gestor de arranque no muestra nada
+**Causa:** No hay elementos en HKCU/HKLM o la carpeta Startup está vacía
+**Solución:** Esto es normal si no tienes programas configurados para iniciar con Windows
+## ❗ El activador no se abre
+**Causa:** El antivirus lo bloquea
+**Solución:** Desactiva temporalmente el antivirus
