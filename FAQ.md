@@ -51,8 +51,33 @@ Estos tweaks pueden mejorar mucho el rendimiento, pero deben usarse con criterio
 De todas formas, todas nuestras optimizaciones están probadas y todas funcionan perfectamente
 
 
-## ¿Qué pasa si cierro ElevenToolbox mientras instala aplicaciones?
+## ⚙️ ¿Qué pasa si cierro ElevenToolbox mientras instala aplicaciones?
 Winget sigue instalando en segundo plano.
 Lo único que pierdes es el registro visual dentro de la app
 
----
+## 🛡 ¿Por qué pide permisos de administrador?
+Porque Winget, los tweaks del sistema y los cambios en servicios necesitan elevación para funcionar correctamente
+
+## 🧱 ¿Puedo usar ElevenToolbox en máquinas virtuales?
+Si, siempre y cuando ElevenToolbox se vaya a ejecutar en Windows 11 de 64 bits
+
+## 🧬 ¿Qué hace exactamente el modo automático del optimizador?
+- Aplica tweaks **Esenciales**
+- Aplica algunos **Avanzados seguros**
+- Limpia archivos temporales
+- Optimiza servicios básicos
+- Ajusta energía
+- No toca tweaks Extra
+
+## 🧯 ¿Cómo restauro los cambios si algo no me gusta?
+De momento, la función de restaurar los cambios no está implementada, pero si abres un _issue_ en github, te pasamos el restaurador de cambios
+
+## 🔐 ¿Por qué el activador HWID está separado?
+Para evitar
+- Integrarlo directamente en la interfaz
+- Problemas con antivirus
+- Riesgos legales
+- Modificar archivos internos
+ElevenToolbox **solo lo lanza**, no lo modifica
+
+## 🛡 ¿Cómo desactivar temporalmente Windows Defender en Windows 11?
