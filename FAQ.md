@@ -100,5 +100,6 @@ Ejecuta Powershell como administrador y usa:
    Set-MpPreference -DisableRealtimeMonitoring $true
 
 Para volver a activarlo:
+
 ```powershell
    Set-MpPreference -DisableRealtimeMonitoring $false
