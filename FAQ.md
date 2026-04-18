@@ -50,7 +50,6 @@ Son seguros, pero pueden cambiar el comportamiento del sistema.
 Estos tweaks pueden mejorar mucho el rendimiento, pero deben usarse con criterio.
 De todas formas, todas nuestras optimizaciones están probadas y todas funcionan perfectamente
 
----
 
 ## ¿Qué pasa si cierro ElevenToolbox mientras instala aplicaciones?
 Winget sigue instalando en segundo plano.
