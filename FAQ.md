@@ -1,5 +1,7 @@
 # ❓ Preguntas Frecuentes (FAQ)
+
 Esta sección cubre dudas sobre ElevenToolbox, su funcionamiento interno y su interacción con Windows 11
+
 ---
 ### ¿Es seguro usar ElevenToolbox?
 Sí. Los tweaks están diseñados para ser seguros y reversibles.
