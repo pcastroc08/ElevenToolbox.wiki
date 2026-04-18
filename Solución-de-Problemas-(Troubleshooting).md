@@ -32,3 +32,9 @@ Aquí encontrarás soluciones a los problemas más comunes al usar ElevenToolbox
 ## ❗ El activador no se abre
 **Causa:** El antivirus lo bloquea
 **Solución:** Desactiva temporalmente el antivirus
+---
+Si tu problema no aparece aquí, abre un **Issue** en GitHub
+--
+## Como desactivar el antivirus
+1. Vamos a inicio y buscamos _Seguridad de Windows_![alt](url)
+2. Entramos en _Protección antivirus y contra amenazas_![alt](url)
