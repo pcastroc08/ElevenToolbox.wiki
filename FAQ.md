@@ -81,3 +81,23 @@ Para evitar
 ElevenToolbox **solo lo lanza**, no lo modifica
 
 ## 🛡 ¿Cómo desactivar temporalmente Windows Defender en Windows 11?
+⚠️ **Adcertencia:** Desactivar Defender reduce la protección del sistema.
+Úsalo solo temporalmente y vuelve a activarlo después
+
+### Método 1 - Desactivar protección en tiempo real (recomendado)
+1. Abre **Configuración**
+2. Ve a: **Privacidad y seguridad → Seguridad de Windows**
+3. Entra en **Protección contra virus y amenazas**
+4. Pulsa **Administración configuración**
+5. Desactiva:
+  - Protección en tiempo real
+  - Protección basada en la nube
+  - Envío automático de muestras
+ Esto desactiva Defender temporalmente
+## Método 2 - Desactivar Defender desde PowerShell (Temporal)
+Ejecuta Powershell como administrador y usa:
+```powershell
+   Set-MpPreference -DisableRealtimeMonitoring $true
+Para volver a activarlo:
+```powershell
+   Set-MpPreference -DisableRealtimeMonitoring $false
